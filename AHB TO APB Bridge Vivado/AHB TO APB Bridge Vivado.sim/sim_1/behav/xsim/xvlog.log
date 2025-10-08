@@ -1,0 +1,12 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/MY_PROJECT/AHB TO APB Bridge Vivado/AHB TO APB Bridge Vivado.srcs/sources_1/new/AHB_Master.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AHB_Master
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/MY_PROJECT/AHB TO APB Bridge Vivado/AHB TO APB Bridge Vivado.srcs/sources_1/new/AHB_slave_interface.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AHB_slave_interface
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/MY_PROJECT/AHB TO APB Bridge Vivado/AHB TO APB Bridge Vivado.srcs/sources_1/new/APB_FSM_Controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module APB_FSM_Controller
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/MY_PROJECT/AHB TO APB Bridge Vivado/AHB TO APB Bridge Vivado.srcs/sources_1/new/APB_Interface.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module APB_Interface
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/MY_PROJECT/AHB TO APB Bridge Vivado/AHB TO APB Bridge Vivado.srcs/sources_1/new/Bridge_Top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Bridge_Top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/MY_PROJECT/AHB TO APB Bridge Vivado/AHB TO APB Bridge Vivado.srcs/sim_1/new/bridge_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module top_tb
